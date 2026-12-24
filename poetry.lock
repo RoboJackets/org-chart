@@ -1122,14 +1122,14 @@ pyparsing = ">=3.1,<4"
 
 [[package]]
 name = "hubspot-api-client"
-version = "12.0.0"
+version = "13.0.0"
 description = "HubSpot API client"
 optional = false
 python-versions = ">=3.7"
 groups = ["main"]
 files = [
-    {file = "hubspot_api_client-12.0.0-py3-none-any.whl", hash = "sha256:5426627ff808fdf259d5b5e4791667a323a2a82d36a834e7e43ec8e8f021aa08"},
-    {file = "hubspot_api_client-12.0.0.tar.gz", hash = "sha256:ddfc60f3a80565dd5bf7fc7554d0d2dabad37926f547436158258772f1a04e69"},
+    {file = "hubspot_api_client-13.0.0-py3-none-any.whl", hash = "sha256:99e19433f2bb7accb53bd2d0f5578ae3443274cff5a4f96bd4adbb6a74dba0ae"},
+    {file = "hubspot_api_client-13.0.0.tar.gz", hash = "sha256:ee9bc41dbd6a424ba776780b861335a35f8aa849207d8c995b9879e416da8596"},
 ]
 
 [package.dependencies]
@@ -2131,4 +2131,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "cea066510d91b396f8dbb80f8ece5023dd05b301d796955561ab17dabf96accc"
+content-hash = "287d23f0dad54f4eb53a7605d71479e1e99370e0f952a19993874b339673dc75"
